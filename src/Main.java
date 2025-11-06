@@ -198,7 +198,7 @@ public class Main extends Application {
         HBox row7 = new HBox(colorPicker,colorLabel);
         HBox row8 = new HBox(datePicker,datePickerLabel);
         vbox = new VBox(20, buttonBox, otherBox,row3,slider,row4,row5,row6,row7,row8);
-        Scene scene = new Scene(vbox, 800, 800);
+        Scene scene = new Scene(vbox, 800, 550);
 
         button.setOnAction(actionEvent ->  {
             clickedNum+=clickStrength*clickMult;
